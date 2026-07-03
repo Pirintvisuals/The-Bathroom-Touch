@@ -1,0 +1,9 @@
+{
+  "name": "bathroom-touch-quoting-agent-sample",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "test": "node test-quote.mjs"
+  }
+}
